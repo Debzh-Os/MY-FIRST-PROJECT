@@ -1,12 +1,13 @@
-# Bean & Brew Coffee
+# My First Project
 
-A simple one-page coffee shop website built with HTML and CSS.
+A simple web page for practicing Git and GitHub.
 
 ## Files
 
-- `index.html` – page structure and content
-- `style.css` – styling and layout
+- `index.html` - the page content
+- `style.css` - the page styling
+- `script.js` - the click counter logic
 
-## How to view
+## How to Run
 
-Open `index.html` in any web browser.
+Open `index.html` in your browser.
